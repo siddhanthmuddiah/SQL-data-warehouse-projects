@@ -56,4 +56,6 @@ This project is licensed under the [MIT License](LICENSE). You are free to use, 
 ---
 ## 🌟 About Me
 
-Hi there! I'm **Siddhanth Muddiah**, also known as **SID**. I’m an IT professional and passionate YouTuber on a mission to share knowledge and make working with data enjoyable and engaging!
+Hi there! I'm **Siddhanth Muddiah**, a Data Science graduate specializing in data engineering, SQL data warehousing, and  analytics. Feel free to explore my work or connect with me if you'd like to collaborate!
+
+
