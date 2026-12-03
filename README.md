@@ -25,7 +25,7 @@ This project involves:
 ------
 ## 🚀 Project Requirements
  
-### Constructing the Data Warehouse (Data Engineering) 
+### Constructing the Data Warehouse (Data Engineering): 
 #### Objective
 Create an end-to-end SQL Server data warehouse to centralize sales data for analytical reporting and informed decision-making.
 
