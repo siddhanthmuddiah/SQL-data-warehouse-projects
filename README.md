@@ -29,7 +29,7 @@ This project involves:
 #### Objective
 Create an end-to-end SQL Server data warehouse to centralize sales data for analytical reporting and informed decision-making.
 
-### Specifications
+#### Specifications
 - **Data Sources**: Import data from two source systems (ERP and CRM) provided as CSV files.
 - **Data Quality**: Resolve data errors and refine quality before analyzing the dataset.
 - **Integration**: Merge both data sources into a single, user-friendly data model designed for analytical queries.
