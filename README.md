@@ -38,7 +38,7 @@ Create an end-to-end SQL Server data warehouse to centralize sales data for anal
 
 
 ---
-### BI: Analytics & Reporting (Data Analysis)
+### BI: Analytics & Reporting (Data Analysis):
 
 #### Objective
 Develop SQL-based analytics to deliver detailed insights into:
